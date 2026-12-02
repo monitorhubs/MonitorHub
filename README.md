@@ -1,6 +1,6 @@
 # Monitor Hub
 
-**Unified monitoring for websites, APIs, servers, and infrastructure.**
+**Uptime, API and server monitoring with built-in status pages, that you can run from AI assistants such as Claude and Cursor.**
 
 Monitor Hub helps developers, DevOps teams, web agencies, and businesses monitor service availability, track infrastructure health, investigate incidents, and share service status from one platform.
 
@@ -18,7 +18,7 @@ Monitor website uptime, API health, Windows and Linux server telemetry, alerts, 
 - **Monitoring Agent** — Configure supported server monitoring through the Monitor Hub agent.
 - **Public Status Pages** — Share service availability and incident updates.
 - **White-Label Status Pages** — Present service status under your own brand with supported configurations.
-- **MCP Integration** — Connect compatible AI clients to supported monitoring capabilities through the Model Context Protocol.
+- **AI Assistant Access (MCP)**: Check status, review incidents, and manage monitors from Claude, Cursor, and other MCP clients.
 
 ## Alert Integrations
 
@@ -33,10 +33,12 @@ Availability may depend on your configuration and subscription plan. Consult the
 
 ## AI Integrations and MCP
 
-Monitor Hub provides a remote Model Context Protocol (MCP) integration for compatible AI clients to access supported monitoring capabilities.
+Monitor Hub runs a remote Model Context Protocol (MCP) server, so AI assistants can work with your monitoring data in plain language: ask what is down, review incidents and server metrics, create, pause, or test monitors, resolve incidents, and update status pages.
 
+- **Access control:** OAuth 2.1 with read-only (`mcp:read`) or read-write (`mcp:write`) scopes.
 - **MCP endpoint:** https://mcp.monitorhubs.com/mcp
 - **MCP guide:** https://monitorhubs.com/docs/remote-mcp
+- **Glama listing:** https://glama.ai/mcp/connectors/com.monitorhubs/monitorhub
 
 See the MCP guide for current client compatibility, authentication, available tools, permissions, and setup instructions.
 
@@ -60,7 +62,7 @@ See the MCP guide for current client compatibility, authentication, available to
 - Businesses that need visibility into website and API availability.
 - Teams managing Windows and Linux server infrastructure.
 - Agencies that need branded status pages for their customers.
-- Developers exploring AI-assisted monitoring through compatible MCP clients.
+- Teams that want to check and manage monitoring from AI assistants.
 
 ## Get Started
 
