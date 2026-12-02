@@ -1,6 +1,6 @@
 # Monitor Hub
 
-**Uptime, API and server monitoring with built-in status pages, that you can run from AI assistants such as Claude and Cursor.**
+**Uptime, API and server monitoring with built-in status pages, that you can run from AI assistants like ChatGPT and Claude.**
 
 Monitor Hub helps developers, DevOps teams, web agencies, and businesses monitor service availability, track infrastructure health, investigate incidents, and share service status from one platform.
 
@@ -18,7 +18,7 @@ Monitor website uptime, API health, Windows and Linux server telemetry, alerts, 
 - **Monitoring Agent** — Configure supported server monitoring through the Monitor Hub agent.
 - **Public Status Pages** — Share service availability and incident updates.
 - **White-Label Status Pages** — Present service status under your own brand with supported configurations.
-- **AI Assistant Access (MCP)**: Check status, review incidents, and manage monitors from Claude, Cursor, and other MCP clients.
+- **AI Assistant Access (MCP)**: Check status, review incidents, and manage monitors from ChatGPT, Claude, Cursor, and other MCP clients.
 
 ## Alert Integrations
 
